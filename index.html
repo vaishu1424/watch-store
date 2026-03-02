@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeless - Luxury Watches</title>
+  <link rel="stylesheet" href="./style.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+       background: url('./9\ watch.webp') center/cover no-repeat fixed;
+    }
+    header {
+      background: #1e293b;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600181953650-3e41d84b1b2d?w=1200') center/cover no-repeat;
+      height: 80vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      padding: 60px 40px;
+      background-color: #ffffff;
+    }
+    .feature-card {
+      text-align: center;
+      padding: 20px;
+      border-radius: 10px;
+      background: #f1f5f9;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .feature-card img {
+      width: 100%;
+      max-width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .feature-card h3 {
+      margin-top: 15px;
+      font-size: 1.2rem;
+    }
+    .feature-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Timeless</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shope.html">Shop</a></li>
+        <li><a href="newarrival.html">New Arrivals</a></li>
+        <li><a href="brand.html">Brands</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Timeless Elegance in Every Second</h1>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <img src="./2 watch.jpeg" alt="Omega Watch">
+      <h3>Elegant Design</h3>
+      <p>Experience modern craftsmanship combined with timeless aesthetics.</p>
+    </div>
+    <div class="feature-card">
+      <img src="./6 watch.webp" alt="Tag Heuer">
+      <h3>Precision Engineering</h3>
+      <p>Only the best mechanisms for unmatched accuracy and durability.</p>
+    </div>
+    <div class="feature-card">
+      <img src="./8 watch.webp" alt="AP Royal Oak">
+      <h3>Luxury Collection</h3>
+      <p>Curated selection of premium brands and limited edition pieces.</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Timeless. All rights reserved.
+  </footer>
+
+</body>
+</html>
